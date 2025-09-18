@@ -30,5 +30,3 @@ async def text2image(
 #### Returns
 
 The tool returns a url of generated image based on the provided text description. The specific format and characteristics of the output may vary based on the underlying model implementation.
-
-```
